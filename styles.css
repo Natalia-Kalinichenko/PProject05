@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+}
+
+body {
+    background-color: #C0C6DC;
+    margin: 0;
+}
+
+ol {
+    padding: 0 0 0 20px;
+}
+
+a {
+    color: #7549EA;
+}
+
+li::marker {
+    font-weight: bold;
+}
+
+li {
+    padding-left: 8px;
+    margin-bottom: 10px;
+}
+
+ul {
+    margin-top: 10px;
+}
+
+.inner-list {
+    list-style-type: disc;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 45px;
+    color: #1F2937;
+}
+
+h2, h3 {
+    font-weight: 700;
+    font-size: 22px;
+    color: #1F2937;
+}
+
+span {
+    font-weight: 400;
+    font-size: 14px;
+    color: #4a5161;
+}
+
+.wrapper {
+    width: 1200px;
+    border-radius: 40px;
+    background-color: white;
+    margin: 27px auto;
+    display: flex;
+    padding: 13px 18px;
+    gap: 60px;
+}
+
+aside {
+    border-radius: 40px;
+    background-color: rgba(224, 235, 254, 0.7);
+    width: 370px;
+}
+
+.content {
+    padding: 40px;
+}
+
+.interests {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.buttons button {
+    width: 290px;
+    height: 48px;
+    border-radius: 16px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.friendship {
+    margin-top: 40px;
+    background-color: #7549EA;
+    border: none;
+    color: #fff;
+}
+
+.walk {
+    border: 1px solid #7549EA;
+    background-color: inherit;
+    color: #7549EA;
+}
+
+.check {
+    display: flex;
+    align-items: center;
+}
+
+.check_img {
+    margin-left: 12px;
+}
+
+.friends {
+    margin: 48px 0;
+}
+
+.friends p {
+    font-weight: 700;
+    font-size: 22px;
+    color: #1F2937;
+}
+
+.friends span {
+    color: #4A5161;
+    font-size: 22px;
+    font-weight: 400;
+    padding-left: 16px;
+}
+
+.btn-item {
+    height: 24px;
+    color: #7549EA;
+    background: rgba(117, 73, 234, 0.2);
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 400;
+    display: inline-block;
+    flex-wrap: wrap;
+    margin-left: 8px;
+    margin-bottom: 8px;
+}
+
+.about > p {
+    display: flex;
+    gap: 24px;
+}
+
+.about > p > b {
+    width: 80px;
+}
+
+.text {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 171%;
+    color: #4a5161;
+}
